@@ -1,11 +1,11 @@
 {"type":"header","manifestVersion":3,"format":"jsonl","locale":"en"}
 {"type":"kind","kind":"active-job","templateVersion":"active-job@1","sourceVersion":"input@1","state":"live"}
 {"path":"en/find-jobs-jura/80-graduate-nurse-tertianum-delemont/","hash":"14adf71cb1e123e8967a0916baf75384d60b0df149af8cd8d11556bff96d064f","reuseHash":"829ecc491192e6b5dbaae43d4303991923fda5d3524a4229362593a0f2bf95b7"}
-{"path":"en/find-jobs-jura/adapted-physical-activity-therapist-apa-therapies-porrentruy-hopital-du-jura-h-ju-porrentruy/","hash":"930ef32bbd4489f6515a85f1880dd27ed06cac7ca9bda2ee3d144cac69786777","reuseHash":"3dbae7adfc825f6b3ccb4a1f6eeac7e9e0ae7982a6a62645e53120d124796c46"}
+{"path":"en/find-jobs-jura/adapted-physical-activity-therapist-apa-therapies-porrentruy-hopital-du-jura-h-ju-porrentruy/","hash":"237e3dc3fd9c6bdda63a4eeb5ed41b7df2697aaf88743c0a16f8bc9f5502f229","reuseHash":"344f82fa5623dcb11a04f15c2c27f932df12b02454ae6bfdb506c73c3e006e80"}
 {"path":"en/find-jobs-jura/afc-pharmacy-assistant-sun-store-apotheke-galenica-bassecourt/","hash":"870c61603ca0972d1b2f2a1913c367f8ed8996a9787ba0a071e800647b414ff4","reuseHash":"543d3a814f4121f0cc2b8b822cc0541dc9c45ed4866e40f575adab9b8f87933e"}
 {"path":"en/find-jobs-jura/apprenti-assc-psychiatric-field-moutier-hopital-de-moutier-moutier-9f0abb/","hash":"86c92f9ec0c104e2ac3f7b5281f60069a1aec8625879e2eb1cd907fb925fb8c7","reuseHash":"c773da054a14fc249d2c4c4cae3307871a5db0087c4705ef46f7d1a777752e23"}
 {"path":"en/find-jobs-jura/apprentice-designer-for-4-years-from-2027-to-2031-e-h-d-csd-engineers-porrentruy/","hash":"0acdc1fd1f915184586f1c0136ab9ea2d63ff5284694f0668151b75e804d6694","reuseHash":"64f9df462fd8822d1f0451b8ded309f62fcff797cb754d51211e45d9fa815156"}
-{"path":"en/find-jobs-jura/apprentice-milk-technologist-cfc-2027-emmi-courgenay-jura/","hash":"b2f328fbda2afbb6c561070732148ccad514047c9b774dccd1a128a865581bfe","reuseHash":"1d17f85a1a9f8308ec642a30607ca48d5ff403eb653a7ee1605cc17c4afcb6bd"}
+{"path":"en/find-jobs-jura/apprentice-milk-technologist-cfc-2027-emmi-courgenay-jura/","hash":"8fb95879d99ff7cf648991b2e69da2ec49d9489f686e52c8e838b54521a0ce5c","reuseHash":"48b02ac746d3b87db826e2cf7e1a93060f810bc646ed5b8c989b3661a4b45ab7"}
 {"path":"en/find-jobs-jura/apprentice-trade-employee-hopital-de-moutier-moutier/","hash":"92785dd7652c013ebeafbea0e34e0f1a9fbeb02e5fc1d2ab3caf30edd5145b2d","reuseHash":"204de43aabd508146ba8d4b2c1c4f07bee1940fcc88315e563b316cf0b162d11"}
 {"path":"en/find-jobs-jura/apprentices-and-cooks-hopital-de-moutier-moutier/","hash":"b85a22bf91b6403404bbf3deaf5267e3f49b9b1296ad710eb2d647e1c2185f5c","reuseHash":"a6d029f1724fe06616d34a0d4c1fca32e19fa4aa2231cb9904bc80875e84acc3"}
 {"path":"en/find-jobs-jura/apprenticeship-assc-assistant-in-community-health-and-care-cfc-moutier-hopital-de-moutier-moutier/","hash":"2b2065a492a9a5173f6efd02c520bd7e4336101f9292c8d871a970bd6a43fb5d","reuseHash":"f1642b64725b8d0314ebc8d2791d5a7638b083bc294e6843b3f44319bfe92d27"}
@@ -31,7 +31,7 @@
 {"path":"en/find-jobs-jura/cfc-versatile-electrical-installer-electric-polyvalent-installer-100-sedelec-saignelegier-succursale-de-sedelec-sa-lausa/","hash":"b7b4de4dd630693f0ba02c2de9ba914e75ec64c4975913d5fa5fa275cfb181e4","reuseHash":"e9d1792cecc8f7e4e9a3e1296fa58619698004a58d0de85c634882a1e21ac2f0"}
 {"path":"en/find-jobs-jura/civil-engineering-engineer-project-leader-infrastructure-orientation-hydraulic-80-100-m-f-d-delemont-afry-delemont/","hash":"2798317945c7799dba2a0c821707e057f3698acb19025dce505f3b195e7d814b","reuseHash":"5d73d4a66581304b6e1c1e8960b95446860cd34f6b27807f00a14e292b9284f8"}
 {"path":"en/find-jobs-jura/civil-engineering-projector-m-f-d-80-100-delemont-afry-delemont/","hash":"ad8246ada08827d6a9b92908bac7da4b04393d35c4bb633780d5ea56a9012ab9","reuseHash":"4bc75164c8dbc937c2c492cd219586e844f166ef0ad3592162c074b90bcca92b"}
-{"path":"en/find-jobs-jura/client-advisor-all-kinds-region-ajoie-full-or-part-time-helvetia-versicherungen-porrentruy/","hash":"ae24eb3147b3ce69ce9d817720b6d5007be90f835eeda8ebc7653e0b437f947f","reuseHash":"93ed5ec1238d9d724c5b387b27c65843c950157562c7b705aee41388222a044f"}
+{"path":"en/find-jobs-jura/client-advisor-all-kinds-region-ajoie-full-or-part-time-helvetia-versicherungen-porrentruy/","hash":"c1c8adadbcc161aacf61f5e9331e2822d85791aaab834fe206392f7d203c9db8","reuseHash":"adeeffe72ad04842442a6901ed447937453a16faf7689415fd33ce7c1d872cca"}
 {"path":"en/find-jobs-jura/construction-manager-construction-manager-electrical-installations-100-sedelec-saignelegier-succursale-de-sedelec-sa-lau/","hash":"ea559a5307ede48c67cdbd1e14a0e0c92bbcac1a09fdb3eff755731bb97ca7f9","reuseHash":"475ba910e82efdd406e18fdc258cb68c50fd9f3057a301cc52129ceb5f638668"}
 {"path":"en/find-jobs-jura/crew-mcdonalds-switzerland-moutier-p8-318487-3/","hash":"e486251423696e5a08fe96b75c108b0dcfc9f65da6e66b28aa13152bba074fd0","reuseHash":"b45568809b58d3a74125c76e346885dfe25a3150e243e3f6df0f726e9fb150d9"}
 {"path":"en/find-jobs-jura/crew-member-mcdonald-s-switzerland-delemont/","hash":"593a259dfc0b27fc091b387c53cd79295db41e1c32b55699fc9cdc1b6206737c","reuseHash":"9395bdb8073879ec42b06d35314098e59ef6cc937301c287271183af845d3646"}
@@ -57,7 +57,7 @@
 {"path":"en/find-jobs-jura/insurance-and-planning-advisor-m-f-80-100-groupe-mutuel-delemont/","hash":"49d8d6eb2573ff62d641e255f7cee1f2bb0cdf227bfd78637082de0150bc1272","reuseHash":"132593fc7b2b64daf8241e5aa9757ed2ae002a424f591bf0ec6a3a3454dec8d5"}
 {"path":"en/find-jobs-jura/internship-kitchen-chateau-de-raymontpierre-100-all-genders-the-living-circle-val-terbi/","hash":"d3a2b2c7c52eb251205e79ccd667ceeeb1774954349b0acd07651afd76399b53","reuseHash":"02d3d8e319545cbae594c6baa6e50c7d23ce0ec342268c7ebd9ebf32d804d6c7"}
 {"path":"en/find-jobs-jura/junior-program-head-of-department-supermarket-genossenschaft-migros-aare-bremgarten/","hash":"9e346ed11ba74d3a9ddbe990ac04c353cf4a773e5a6793b1a82f111bfb8ece11","reuseHash":"4bdd796fb5df70a96e8e4eb3389c57fc0689530a68cee33c3eb407cd38f18f87"}
-{"path":"en/find-jobs-jura/learning-electric-planner-cfc-all-bkw-saignelegier/","hash":"8194dbdb63c067ff6b77b94bb58f06fbedc56739207b3138158e3ef9391aa3c4","reuseHash":"8936dea2cde6b080a197645449123bedd03aaa2aa1505c25be4a13095bf505b8"}
+{"path":"en/find-jobs-jura/learning-electric-planner-cfc-all-bkw-saignelegier/","hash":"6979cfc63be7ef9a736dbccfdda3e21d15e1f30d101a1d80062027743c623b71","reuseHash":"17ed50e868b73f80f49ae4d0f5b8bcff65b233bbc74d76c7b420bee83e4ae7c9"}
 {"path":"en/find-jobs-jura/learning-places-2027-clinique-le-noirmont-le-noirmont/","hash":"ec94ee00f95712accc27a5f01b58f3efe273ff58e19950bf57d7bcb4736e1cf0","reuseHash":"7a1ee1477835d0872d36bee93eadb337b04629a26e6b9df9cdcaf59266137f42"}
 {"path":"en/find-jobs-jura/logistician-logistician-learning-cfc-mixed-distribution-jura-la-poste-suisse-delemont/","hash":"82610d22915ab4b89f0c3eb9843840e22943b95e5ae159df671222864721c0df","reuseHash":"ad5e06dec70e5bd999af762526e55e246dd000b8e87f21317cb3f5f9dd1ffc94"}
 {"path":"en/find-jobs-jura/logistician-ne-cfc-learning-valfleurier-delemont/","hash":"25b9359f535c1382febe31a989f0b4ed5dcf54e04796ffc3da1bed8876345c12","reuseHash":"dcff8c65dc1a08bbb8c5de159dad953b2f2caf10346f803c472fd163664108e0"}
@@ -1113,7 +1113,7 @@
 {"path":"en/find-jobs-jura/praktikant-in-wms-3-1-confederazione-delemont-suisse/","hash":"ef97316d343772d3c620efad0ac38cc035465a5f5893d1176383a0ea2c1b3c37"}
 {"path":"en/find-jobs-jura/praktikant-in-wms-3-1-confederazione-zollikofen-bcazbj","hash":"78c8b4a0c824905773901b7724dc7b105fd887717917263a22d6125aba5b3295"}
 {"path":"en/find-jobs-jura/praktikanten-medizinische-sekretare-medizinische-sekretariate-delemont-und-porrentruy-hopital-du-jura-h-ju-porrentruy/","hash":"da8d88b399cdfa08a3410799b005c3255a82cb1879926ca09c3f1b91ad7e5e48"}
-{"path":"en/find-jobs-jura/praktikum-r-i-beherrschung-eines-innovativen-herstellungsverfahrens-fur-die-luxusindustrie-richemont-delemont","hash":"8b3cfecab391fafcc82e90fb043e00ba964b541432ed4125609e49bdb4300e0e"}
+{"path":"en/find-jobs-jura/praktikum-r-i-beherrschung-eines-innovativen-herstellungsverfahrens-fur-die-luxusindustrie-richemont-delemont","hash":"f0021512431881a97261d69f4809ba407d8bc2bc8aad20f91f6833d874d155f9"}
 {"path":"en/find-jobs-jura/pratiques-du-pneumatique-region-de-moutier-ipersonal-ag-moutier-jura/","hash":"1ec93ff221efd6098d98aabc08bf5897ca5fa82ffdfc18888d546d38de0ae2fa"}
 {"path":"en/find-jobs-jura/pratiques-du-pneumatique-region-de-moutier-ipersonal-ag-moutier-und-umgebung/","hash":"b06cfbb78a54d9492999cef7d2fa0476ed2e9c7de3f9aca04da2af20df379e62"}
 {"path":"en/find-jobs-jura/principal-forward-deployed-engineer-data-scientist-microsoft-alle","hash":"15e518c2a11d4c2b53437de4e64d3225df7651add27f66d28ad8a7d64767ab7f"}
@@ -1288,7 +1288,7 @@
 {"path":"en/find-jobs-jura/sport-leader-caisse-h-f-stundenvertrag-40-delemont-decathlon-delemont","hash":"eecbb2f6667d4b0814794e8c4302c17227c6b9a210d3022ee4ebb241256263de"}
 {"path":"en/find-jobs-jura/sports-auxiliary-seller-m-f-otto-s-ag-delemont-963ddcf4/","hash":"80c2e1758dcb6695f7aabf4a6c1a730ac39adba9fc5fac6029b464d9d62a3368"}
 {"path":"en/find-jobs-jura/staff-data-scientist-ottimizzazione-della-supply-chain-on-running-zurich","hash":"34b563eb233aaf4f94e60b1f96633b4d147d17054757ac02dd0261ab091e0ab6"}
-{"path":"en/find-jobs-jura/stage-r-i-maestria-di-un-processo-di-fabbricazione-innovativo-per-l-industria-di-lusso-richemont-delemont","hash":"899fbe214a3ebb6c3cbdce5b3f6b50c66ef8d3086195585361ac27deaef9c8db"}
+{"path":"en/find-jobs-jura/stage-r-i-maestria-di-un-processo-di-fabbricazione-innovativo-per-l-industria-di-lusso-richemont-delemont","hash":"41bc9235ecc6a094f955c11b5ed4eb9483599041dce330c9ce1531618a000b2f"}
 {"path":"en/find-jobs-jura/stage-r-i-meistereiung-eines-innovativen-herstellungsprozesses-fur-die-luxusindustrie-richemont-delemont","hash":"e0528dd2bb66be7751f98848c46bf9db159d6817beec4f7aab603466fa7a3091"}
 {"path":"en/find-jobs-jura/stagiaires-secretaires-medical-e-s-secretariats-medicaux-delemont-et-porrentruy-h-ju/","hash":"08d45a70000a31a542d1883a465ad43b9318f8a3a431f00d1cfb1b843b89d111"}
 {"path":"en/find-jobs-jura/stellvertretende-filialleitung-a-80-100-in-der-region-limmattal-jysk-limmattal-vb91yk/","hash":"88eb1e9508baa30dc37670ac8c490ff0542319b6bf0c05ab42bcee1a05c7b80b"}
@@ -1451,7 +1451,7 @@
 {"path":"en/find-jobs-jura/zweigstelle-80-100-valiant-bank-ag-moutier","hash":"ee87006dd3470e00fc6a827b68f4f2afb8e9ffc7fbb9ca02b04908866e3d003e"}
 {"type":"kind","kind":"legacy-slug-bridge","templateVersion":"legacy-slug-bridge@1","sourceVersion":"input@1","state":"live"}
 {"path":"en/find-jobs-jura/80-laurea-in-infermiera-tertianum-delemont","hash":"da9db3d2036d0a81bb5a6c69ddf1dba266bd20f4f22573ff8d9b8517a5aa0a44"}
-{"path":"en/find-jobs-jura/adapted-physical-activity-therapist-apa-terapie-porrentruy-hopital-du-jura-h-ju-porrentruy","hash":"b57bcadfe97c820f85211062707a601cbe5feedde4f359f39ddffb57d8d314f8"}
+{"path":"en/find-jobs-jura/adapted-physical-activity-therapist-apa-terapie-porrentruy-hopital-du-jura-h-ju-porrentruy","hash":"852e2f5aa9400750bb299ac0c0f2f58f258a47c6ca2509161675392e71294d85"}
 {"path":"en/find-jobs-jura/apparecchio-micromeccanico-donze-baume-les-breuleux","hash":"84d1351a3558c55a78023e7aff524d1ace5199f762ce8056cdba4250d7893067"}
 {"path":"en/find-jobs-jura/apprendista-commerciale-hopital-de-moutier-moutier-fe836c52b5","hash":"b38be55ef7330af7df42cef4d31c0e4706985f08df8eff7fe54ccc6d5e8a54c7"}
 {"path":"en/find-jobs-jura/apprendista-per-4-anni-dal-2027-al-2031-e-h-d-csd-engineers-porrentruy","hash":"82e686e2b0dc7430468a6d96e0d99288e66914b3e3e212cafadbe78448450c6d"}
@@ -1480,7 +1480,7 @@
 {"path":"en/find-jobs-jura/conseiller-ere-en-prevoyance-et-en-finanza-a-delemont-axa-svizzera-delemont","hash":"5370770beeb3a375b5693e62036eaf42c35ce351c682456122010108de21f4bd"}
 {"path":"en/find-jobs-jura/consigliere-assicurativo-dell-agenzia-delemont-axa-svizzera-delemont","hash":"613b2111cb022a61e135b236beaa021a75ea588555d100b68262057a2063934a"}
 {"path":"en/find-jobs-jura/construction-manager-construction-manager-impianti-elettrici-100-sedelec-saignelegier-succursale-de-sedelec-sa-lausanne-","hash":"54a39f67d460c72048fa0624f5b7b47efe5ab979d5241ea2e47d9919293a82e1"}
-{"path":"en/find-jobs-jura/consulente-clienti-tutti-i-tipi-regione-ajoie-tempo-pieno-o-parziale-helvetia-versicherungen-porrentruy","hash":"cf472db43861a41094b93b0da703a73e27c83fd72ee79b42a4db5be8bd2b6d35"}
+{"path":"en/find-jobs-jura/consulente-clienti-tutti-i-tipi-regione-ajoie-tempo-pieno-o-parziale-helvetia-versicherungen-porrentruy","hash":"5b8b03589203e8f230c0ba83b68bcf547c0a090d1c303664ee12a2e84df07c36"}
 {"path":"en/find-jobs-jura/consulente-per-l-assicurazione-e-la-pianificazione-m-f-80-100-groupe-mutuel-delemont","hash":"c786ae8853325e14adc8863272650c68e9141181193b48fc932f4d29092b7d31"}
 {"path":"en/find-jobs-jura/corso-di-orientamento-professionale-coop-muttenz-3f2510","hash":"40eb28608d398dc5f3d7f84409c35c80b1503fc80a14b166479db70296cac8f4"}
 {"path":"en/find-jobs-jura/corso-di-orientamento-professionale-coop-muttenz-7e49c4","hash":"a4a86450893f583a79a5197b701344165c5bc6e8cdec8a1dd62dda7d2428c70c"}
@@ -1510,7 +1510,7 @@
 {"path":"en/find-jobs-jura/installateur-electricien-cfc-polyvalent-installatrice-electricienne-polyvalente-100-sedelec-saignelegier-succursale-de","hash":"f801663d43dae6a8e558f2191d13b6062a7d1bd07e23a0e670cb25863db07894"}
 {"path":"en/find-jobs-jura/intern-front-office-chateau-de-raymontpierre-100-tutti-i-generi-the-living-circle-val-terbi","hash":"41fe9342802fa69fe2cf45f48c4bb918dc55f04cb34dca31ad23c6088eeae9c6"}
 {"path":"en/find-jobs-jura/leader-dell-esperienza-degli-ospiti-mcdonald-s-switzerland-moutier","hash":"0e0966fed38c0f486efb9c99b70c9905afcf834e489bfee57d4d592b68460667"}
-{"path":"en/find-jobs-jura/learning-electric-planner-cfc-tutti-bkw-saignelegier","hash":"bfdbd378798705ba35b2b5236a0e5749c140dc3d9dedb930bd6ce869e7d85976"}
+{"path":"en/find-jobs-jura/learning-electric-planner-cfc-tutti-bkw-saignelegier","hash":"aa940c628f80c62463e4faa91422780c02b3e994d63feacd1332706eac1e061a"}
 {"path":"en/find-jobs-jura/logisticista-logistician-learning-cfc-distribuzione-mista-jura-la-poste-suisse-delemont","hash":"1969edd2bb0c573c205605315b2fec315d6482aebf0fe7d620d6e936c344262e"}
 {"path":"en/find-jobs-jura/luoghi-di-apprendimento-2027-clinique-le-noirmont-le-noirmont-12de32d837","hash":"1cf0513b0e67beb6c358faa0b8c4737ee79e0f38a2bd17d514a173d4466672cf"}
 {"path":"en/find-jobs-jura/manutenzione-responsabile-richemont-glovelier","hash":"968fc157f0d1ec9786253e140a9e942f6552837b91e4e16283c1975d7ea6577e"}
@@ -1540,7 +1540,7 @@
 {"path":"en/find-jobs-jura/swc-retail-manager-progettazione-e-realizzazione-di-esperienze-di-acquisto-coop-muttenz-de8cb1","hash":"7abe35f7a1a73eaece101d0d5567b471d64a1af53c14710398006fb1b1cca371"}
 {"path":"en/find-jobs-jura/team-leader-assistenza-clienti-cassa-e-fiori-migros-delemont-societe-cooperative-migros-bale-delemont-n96diq","hash":"fd14eddebeb94e67871b018f3862344db434ac3a75028d2383607b0a3878901b"}
 {"path":"en/find-jobs-jura/tecnico-di-analisi-biomedica-degli-studenti-tab-es-hopital-du-jura-h-ju-delemont","hash":"7180c0fa02926c57dee827675dde798a900dd7d3424765555ae7f23a5e5010d6"}
-{"path":"en/find-jobs-jura/tecnologia-del-latte-di-apprendista-cfc-2027-emmi-courgenay-jura","hash":"4a742c4cc46744066f767d1463e5e2a38a33176b9cd1cf245d71acc5c776fd16"}
+{"path":"en/find-jobs-jura/tecnologia-del-latte-di-apprendista-cfc-2027-emmi-courgenay-jura","hash":"38e1bed5b2cfc3447a6a9ec2588873d121a6d0cd8de4dfec1423ababa19408c9"}
 {"path":"en/find-jobs-jura/traduttore-trice-in-materia-di-asilo-confederazione-svizzera-alle-standorte-des-sem","hash":"71e8348c6202e385dc402024813d680056e1ab432fc3081a9b0593fa96ee9870"}
 {"path":"en/find-jobs-jura/ufficiale-medico-hopital-du-jura-h-ju-delemont","hash":"c29f4d683a568603a2716492230fc6a21bd8938355c9061f33fc22451fe4497e"}
 {"path":"en/find-jobs-jura/venditore-topshop-m-f-d-landi-arcjura-sa-alle","hash":"eb8ef5c8413cc305f95b6a93709d5498f8656f4ce1fb077ee32028d07fd13e2c"}
@@ -1577,7 +1577,7 @@
 {"path":"en/find-jobs-jura/search-dance-winterthur/","hash":"fcef44037addf0c9145642fb6dbeafc316721e3d4497f80dcf126b90f0189f50"}
 {"path":"en/find-jobs-jura/search-electrical-saignelegier/","hash":"2e86ed968b30c72290da70eed1146b09a213383fd798674282217d96dfa0fc60"}
 {"path":"en/find-jobs-jura/search-electrician-cfc-installer-100-salary-switzerland/","hash":"fec963d6866714ca569d3a3b92d948d6ed041801d834978598e5a1d627d52eba"}
-{"path":"en/find-jobs-jura/search-electrician-lausanne/","hash":"6ec4880ed760d4d7cccc6f1d1c7f7016a163cd35e2dec645d42f073b9c6d506e"}
+{"path":"en/find-jobs-jura/search-electrician-lausanne/","hash":"a5cdf0fed451e08694d5d1dcacaa7d22cede2ff338d01f64cda2735220c5f671"}
 {"path":"en/find-jobs-jura/search-emergency-delemont/","hash":"4afcf2a9a6d3fc6d55ab1e4e5f1770d786fdbd85da5c478459731af2a46436e7"}
 {"path":"en/find-jobs-jura/search-excellence-martigny/","hash":"702f22f840c168b94b59b053e881bf5528886a2875729ce676773fde32548ba6"}
 {"path":"en/find-jobs-jura/search-excellence-sion/","hash":"fce108211f8b45dddc1ae223c2a835fe1ac23e9285a1f1207e89b96d371c1356"}
@@ -1630,7 +1630,7 @@
 {"path":"en/find-jobs-jura/search-noirmont-le-noirmont/","hash":"b7f9585b0f28871289b22ccbecabb99fb26c99133e96c5d559f9b83c8700255f"}
 {"path":"en/find-jobs-jura/search-nurse-le-noirmont/","hash":"39fa7b59b60b0d720b0fe4742dc431fb6fac8788d39effb4c9cba802b892a432"}
 {"path":"en/find-jobs-jura/search-physical-porrentruy/","hash":"0622b0bdd9ff799e3d87d6f4ea7a3c521f60f865ffeef82310800d02a397a273"}
-{"path":"en/find-jobs-jura/search-physical-visp/","hash":"306ea2e66e7c64a91e52e6b9a4eeecd01df36b438c965ea0c2e3351ba775a8a2"}
+{"path":"en/find-jobs-jura/search-physical-visp/","hash":"448a6e7eb9f7daa47b6882d90b00dfba82cea5d36d5694093badeeec310e232f"}
 {"path":"en/find-jobs-jura/search-polishing-specialist-salary-switzerland/","hash":"8e2d7255d5863bbf4871c03848dca5e192a697366191d05710e01a03b15a116b"}
 {"path":"en/find-jobs-jura/search-polishing-specialist/","hash":"84ef8ae76340bca4039a71cbbdc73633557d7b76f819e5d16abc2f696e0cd265"}
 {"path":"en/find-jobs-jura/search-polyvalent-saignelegier/","hash":"3d6665b9b2f5353539b6ba9727720ae8791e34fcbbf388da0566b656c3ba6d20"}
@@ -1656,7 +1656,7 @@
 {"path":"en/find-jobs-jura/search-real-estate-project-manager-salary-switzerland/","hash":"56f60e006f00b4590dd13730536071cb483a0096b6550e2a16223bb38899a552"}
 {"path":"en/find-jobs-jura/search-real-estate-project-manager/","hash":"5e9539bade4df7df7b2eeea7c6727b92682e9653b703925fa58139dde9774d98"}
 {"path":"en/find-jobs-jura/search-research-delemont/","hash":"1af3ce6e4aa7e546a13981ba93ef16818f6464c20de8f475620ef8972307f26c"}
-{"path":"en/find-jobs-jura/search-restaurants-basel/","hash":"807f9a7e1144a3a579416ee64c9cc47b3ed0e216ec889437063114c86366dc63"}
+{"path":"en/find-jobs-jura/search-restaurants-basel/","hash":"8c633e5fa83057d0f43fbc3798dbdb6b8c21c03ad212c4541e1708a8037a961c"}
 {"path":"en/find-jobs-jura/search-sedelec-lausanne/","hash":"c77a00743d14c710e3f9579e111f1a7e3171a3393375ec5ffe2714d39bfa5c49"}
 {"path":"en/find-jobs-jura/search-sedelec-saignelegier/","hash":"02e2dcd8cf609e81f10ac7f3506df59e54d33c1bf40a8197d4fa016dd9a4e9b1"}
 {"path":"en/find-jobs-jura/search-service-delemont/","hash":"b0a33a26d631ea3a8f945c2180f40112570a04f3be582059abf4f67a2473f461"}
