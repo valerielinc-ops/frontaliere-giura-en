@@ -309,14 +309,14 @@
 {"type":"kind","kind":"expired-soft-landing","templateVersion":"expired-soft-landing@1","sourceVersion":"input@1","state":"live"}
 {"path":"en/find-jobs-jura/100-cooker-lead-party-hotelis-ag-porrentruy-0e3341d7/","hash":"04c8cff32492db6a9ca2b2a483c1354ac68cb958f7e1f38a8ba2e3ad0a42d5ea"}
 {"path":"en/find-jobs-jura/100-m-f-polymechanic-walter-hiltbrunner-s-a-vicques-710f16ea","hash":"925f8a877bf4faccc0bad7813ea9a0e29e783a9410cd1e6566463ec2ebca514e"}
-{"path":"en/find-jobs-jura/2027-apprendimento-bancario-formazione-aziendale-di-base-jura-ubs-suisse-romande","hash":"01b767c5b94f49557638c55ea49b505feff52a1e688dc724c919aa5a0422ddb3"}
-{"path":"en/find-jobs-jura/2027-apprentissage-bancaire-formation-commerciale-de-base-jura-ubs-suisse-romande/","hash":"3a438cfdd08f043e4372ac4a09b0513107390331e7b8de41aa4f5594863a1b01"}
-{"path":"en/find-jobs-jura/2027-banking-learning-basic-business-training-jura-ubs-suisse-romande/","hash":"4f9ffc887ba0df0b47aa28b49a0fcdb5a870cbc6029d9485262dca0949931490"}
-{"path":"en/find-jobs-jura/2027-bem-formation-bancaire-initiale-post-maturite-ju-mars-ubs-suisse-romande/","hash":"2b17bbc9bfba41f60a25db0e2bbbb7f5d74642af85a7a4ea65c5f3f4beea8bab"}
-{"path":"en/find-jobs-jura/2027-bem-formation-bancaire-initiale-post-maturite-ju-septembre-ubs-suisse-romande/","hash":"28aaa0cfa00062782f4ec71ac88bcbd5d697d3b2f20a686edd0f6bc8d0db5005"}
-{"path":"en/find-jobs-jura/2027-bem-formazione-iniziale-post-maturity-banking-lu-settembre-ubs-suisse-romande","hash":"9ffed8f9ef9471103a70de64ff2f20933ec47cc792ba15baeae58760884609d0"}
-{"path":"en/find-jobs-jura/2027-bem-initial-post-maturity-banking-training-ju-september-ubs-suisse-romande/","hash":"3bde42f996d00db30cf0f526cb482d276df8fa4a1b64f69aaafeb848e03b35e4"}
-{"path":"en/find-jobs-jura/2027-bem-initial-post-maturity-banking-training-june-march-ubs-suisse-romande/","hash":"87ba227571f3527806e294a3c8ff8be98c4393708bf693ab481139d9f22e5612"}
+{"path":"en/find-jobs-jura/2027-apprendimento-bancario-formazione-aziendale-di-base-jura-ubs-suisse-romande","hash":"1398d368fd6450efa011729ed9f6e8eb85e9005eb07a7469d9d50d235c63d136"}
+{"path":"en/find-jobs-jura/2027-apprentissage-bancaire-formation-commerciale-de-base-jura-ubs-suisse-romande/","hash":"cd0ad84b65df6710d37af73acf33c308ef877f6ba35445bb80c9d9d5703cb778"}
+{"path":"en/find-jobs-jura/2027-banking-learning-basic-business-training-jura-ubs-suisse-romande/","hash":"f98568f089e1f23a6b31fdbd5a1ed24ca7586dc4d040c3d5bdadbe015895e3ba"}
+{"path":"en/find-jobs-jura/2027-bem-formation-bancaire-initiale-post-maturite-ju-mars-ubs-suisse-romande/","hash":"e2d7c4d38d23e0ac709766a03592ef12a46736f99aad5678151f58b1af8d6d3e"}
+{"path":"en/find-jobs-jura/2027-bem-formation-bancaire-initiale-post-maturite-ju-septembre-ubs-suisse-romande/","hash":"2afa548d1370778b9d3d0cd14342487bc1ecffaf59202e0d762365c8bee7b4d2"}
+{"path":"en/find-jobs-jura/2027-bem-formazione-iniziale-post-maturity-banking-lu-settembre-ubs-suisse-romande","hash":"5212a5ebe99b301e821062c892ba4e89224df68cde267304c9ff29c2d385a0aa"}
+{"path":"en/find-jobs-jura/2027-bem-initial-post-maturity-banking-training-ju-september-ubs-suisse-romande/","hash":"04a9ff6e4df48a13b066f8c7602a2c10900b04258707208c1c67fc86a671badd"}
+{"path":"en/find-jobs-jura/2027-bem-initial-post-maturity-banking-training-june-march-ubs-suisse-romande/","hash":"640b10df24e428d0ecda9def116c51e7ca532fd03b37cf0f08dc8597f6bcf977"}
 {"path":"en/find-jobs-jura/40-venditore-versatile-coop-genossenschaft-delemont/","hash":"9877342e5e8024abd6d1eb2ee03b8cef56a82087b82ee2c79d30440eafce7032"}
 {"path":"en/find-jobs-jura/40-versatile-seller-coop-genossenschaft-delemont/","hash":"1ed014a928dbf7726be6703223b6c2aa99476d7c6a3dc0b46a33a0520b20640f"}
 {"path":"en/find-jobs-jura/abbigliamento-dresser-m-f-patek-philippe-alle/","hash":"f5de3f6ef0abc12fd2fe50909f2e91c39bf4e648d480b74e71c5389347a3b42d"}
@@ -463,7 +463,7 @@
 {"path":"en/find-jobs-jura/bachelor-of-science-fhnw-en-optometrie-f-m-d-dans-tout-la-suisse-fielmann-group-alle","hash":"d90ba7a7a7938362f1a07d086a188cecc91ddab7540408bf05ea5c482067b202"}
 {"path":"en/find-jobs-jura/bassecourt","hash":"d5cd46facd1cd7844461405a90331b9a4c41acc7c975b6f98b940020b52bd70e"}
 {"path":"en/find-jobs-jura/bauingenieur-im-aussendienst-region-st-gallen-chur-m-w-d-hilti-alle","hash":"c80404efdb2e4ea1fe858d2567725d2d618f3cd8f44cd9caead38d522425c53c"}
-{"path":"en/find-jobs-jura/bem-2027-formazione-bancaria-iniziale-post-scadenza-ju-marzo-ubs-suisse-romande","hash":"0849289198256beef004d93fa7df3bb88a737d0d2cf89125705550e2b94d23c2"}
+{"path":"en/find-jobs-jura/bem-2027-formazione-bancaria-iniziale-post-scadenza-ju-marzo-ubs-suisse-romande","hash":"3be19a810c5795ded7fd4c78af8811dce3ae22c1872cf9ee363b7865d459c125"}
 {"path":"en/find-jobs-jura/berufstherapeut-hopital-du-jura-h-ju-delemont/","hash":"77bb4f975d3c0ef4164b36addc3a5ef81945a275cf49aefcc18e7cff29266c57"}
 {"path":"en/find-jobs-jura/besucher-m-w-bm-emploi-sa-le-noirmont-384d359a","hash":"8f69155e50997dbcff4c4cbb71ca57f18572ffbe5612d2507241687d658d60e5"}
 {"path":"en/find-jobs-jura/betreiber-hopital-du-jura-h-ju-delemont-676883/","hash":"22cad014bb437f3f7578100970ee5dcc3399ba89d24f6cb496e6dd94fb85c7fe"}
@@ -1462,7 +1462,7 @@
 {"path":"en/find-jobs-jura/specialist-in-restoration-m-f-80-100-clinique-le-noirmont-le-noirmont/","hash":"df83f3923c4bfacd433e94bff78190db84fc4e16689a800fab002fff1647abef"}
 {"path":"en/find-jobs-jura/specialist-manufacturing-mechanized-donze-baume-les-breuleux/","hash":"ac03d5f2b69912229be395d94c76d2b3bb0095a3910cd6c73e19f5a22275533e"}
 {"path":"en/find-jobs-jura/specialist-seller-in-fresh-products-migros-delemont-societe-cooperative-migros-bale-delemont/","hash":"4d71589c74272bdb88cce52edafee719baa062362baafd45999fe8b35f6cb966"}
-{"path":"en/find-jobs-jura/specialist-seller-in-fresh-products-migros-porrentruy-societe-cooperative-migros-bale-porrentruy/","hash":"347349dafd28f04251df1ebddf752ced000ea2f788e5b49c6a68f2109bb4b816"}
+{"path":"en/find-jobs-jura/specialist-seller-in-fresh-products-migros-porrentruy-societe-cooperative-migros-bale-porrentruy/","hash":"c703ece430bc73b1af2a4ef9b978a79b989068b6643e12d49bd0978a9da56ae8"}
 {"path":"en/find-jobs-jura/specialista-di-lucidatura-professionale-donze-baume-les-breuleux/","hash":"50a16b098ad03c0f9d9b419a6b179b9bd95cffdc680d856b014d0a69ec2b6081"}
 {"path":"en/find-jobs-jura/specialista-in-restauro-m-f-80-100-clinique-le-noirmont-le-noirmont/","hash":"5f3b06eebe4bf1788c250f39d7966103035282076a750717c95bee9eacd1c629"}
 {"path":"en/find-jobs-jura/specialiste-en-restauration-f-h-80-100-clinique-le-noirmont/","hash":"bd5e60b3c77cbbef2e01f7221aabf4b1e13102bb6fc55ac2a7e7d459f571fbe3"}
@@ -1514,7 +1514,7 @@
 {"path":"en/find-jobs-jura/technicien-ne-en-radiologie-medicale-trm-radiologie-delemont-et-porrentruy-h-ju-hopital-du/","hash":"31598e540648f80c48ad94c68360725eb895c764e223c795964d27af95ca89db"}
 {"path":"en/find-jobs-jura/technicien-qualite-production-richemont-les-breuleux/","hash":"ece8fcefb192b4959656f892a58c229c8a0515870ffd85238e40fb9aa7b1c63b"}
 {"path":"en/find-jobs-jura/tecnico-data-center-jura-on-site-reboot-monkey-jura","hash":"5d29e75a1f4465933bf6579637a112e3d9c969cd858d31c9acad365323f55a9b"}
-{"path":"en/find-jobs-jura/tecnico-del-data-center-jura-in-sede-reboot-monkey-jura","hash":"0bc3cf630cd08e1310e2dfb7018c0a860f290cd5ef25b748555feb09ff55090b"}
+{"path":"en/find-jobs-jura/tecnico-del-data-center-jura-in-sede-reboot-monkey-jura","hash":"e6372b4657544a36e17ede1e78a4467a506cd54ce1e6bfffd9f8592d768f677b"}
 {"path":"en/find-jobs-jura/tecnico-di-analisi-biomedica-degli-studenti-tab-es-hopital-du-jura-h-ju-delemont/","hash":"2db61b3831708e8c3244326575f2701b5c90874ab9ba78a45539608338ace282"}
 {"path":"en/find-jobs-jura/tecnico-di-manutenzione-quadri-elettrici-groupe-e-alle","hash":"35a736ec93bdb6e946a5c15617ae016ef8125322f88a6fedf2dde3b439dcf1ab"}
 {"path":"en/find-jobs-jura/tecnico-di-servizio-per-impianti-di-riscaldamento-a-gasolio-ariston-group-alle","hash":"72bf6a918974c544ee34e62f53fff78533595bd57b0cb27388abeb5eb02e9167"}
@@ -1565,8 +1565,8 @@
 {"path":"en/find-jobs-jura/vendeur-se-polyvalent-e-coop-porrentruy/","hash":"6072027fccf7b6d32a7ead4985dcc6f5c08394ccd73791876ae4cda84a141bff"}
 {"path":"en/find-jobs-jura/vendeur-se-specialise-e-en-produits-frais-migros-delemont-societe-cooperative-migros-bale-delemont-cyi8pn/","hash":"b0e3d9274b0c702967883b96f8c8b0da454980ccdc9c044279094232e409a6ac"}
 {"path":"en/find-jobs-jura/vendeur-se-specialise-e-en-produits-frais-migros-delemont-societe-cooperative-migros-bale-delemont/","hash":"a890fef511ee4ecbc184e8f52fff6dbb01521e4a6a05c383f5af6351f7dc1b8a"}
-{"path":"en/find-jobs-jura/vendeur-se-specialise-e-en-produits-frais-migros-porrentruy-societe-cooperative-migros-bale-porrentruy-8bussl/","hash":"2505175e2dd4a1f78950a8a481c0291f708291d6e3b556905d92de97b4e75dcf"}
-{"path":"en/find-jobs-jura/vendeur-se-specialise-e-en-produits-frais-migros-porrentruy-societe-cooperative-migros-bale-porrentruy/","hash":"cb5af9195e95f502402b06267b7c4211926760097804b734e9ee2344a2614eaa"}
+{"path":"en/find-jobs-jura/vendeur-se-specialise-e-en-produits-frais-migros-porrentruy-societe-cooperative-migros-bale-porrentruy-8bussl/","hash":"e5142305408e35a24bbc099ea10c1329356cd89476524f228260249965d12dfe"}
+{"path":"en/find-jobs-jura/vendeur-se-specialise-e-en-produits-frais-migros-porrentruy-societe-cooperative-migros-bale-porrentruy/","hash":"a67c34d03030c333a973987f134f2badf3c2928d8b2c8ba21490ff14375446e1"}
 {"path":"en/find-jobs-jura/vendeur-se-specialise-e-food-migros-moutier-societe-cooperative-migros-bale-moutier-dt7msi/","hash":"dffdf2fdcb80959caac172dad48dcf9962a13ed69de0c5fba52bb88aa1b1d8c3"}
 {"path":"en/find-jobs-jura/vendeur-se-specialise-e-food-migros-moutier-societe-cooperative-migros-bale-moutier/","hash":"571339d66ccc6252793055969bb417c0dbd9406aa286c0c1eeb54a74b9b68f2c"}
 {"path":"en/find-jobs-jura/vendeur-se-vins-boissons-coop-delemont-qqk9rd/","hash":"c37c28262bce47fd9d6e370a74d9c15a3ebbb09bf1d25269fe1cffb1a376dbd6"}
@@ -1596,7 +1596,7 @@
 {"path":"en/find-jobs-jura/venditore-multiuso-coop-genossenschaft-porrentruy/","hash":"e218470a1cdb7c30a0ae5160047b1301b903b7a76adc6510a9b025b744104743"}
 {"path":"en/find-jobs-jura/venditore-specializzato-food-migros-moutier-societe-cooperative-migros-bale-moutier/","hash":"f7642ee57a2ffe83613af077d94bf88d2c107776dbfb7baa8cdc38bb43a643e8"}
 {"path":"en/find-jobs-jura/venditore-specializzato-in-prodotti-freschi-migros-delemont-societe-cooperative-migros-bale-delemont/","hash":"4ce688d0ccfdbd76b89985d6764ef091de10e7998f9b719bc0ecfe6dd5655dc0"}
-{"path":"en/find-jobs-jura/venditore-specializzato-in-prodotti-freschi-migros-porrentruy-societe-cooperative-migros-bale-porrentruy","hash":"5c9429845cc5b4111366b196a542b0c51eae0eb88063d277b0f50da278624af0"}
+{"path":"en/find-jobs-jura/venditore-specializzato-in-prodotti-freschi-migros-porrentruy-societe-cooperative-migros-bale-porrentruy","hash":"f4f6f022ba9bbe08231e447bba03b96ad2a0a79e3fef009382690ace38bf0466"}
 {"path":"en/find-jobs-jura/venditore-topshop-m-f-d-landi-arcjura-sa-alle/","hash":"f594adb566a2d329fd641aa63253a5c393c2b12bb298f6aa0f7cb43d4ff239cc"}
 {"path":"en/find-jobs-jura/venditrice-venditore-m-w-d-volg-montfaucon/","hash":"04a831c10aaa6f2ea62a325e4241ac8f6f24f640342815e06a2550efe4999f64"}
 {"path":"en/find-jobs-jura/venditrice-venditore-volg-courrendlin/","hash":"15b2871b63692a59633fb60812351af021647cf6b7b070c196800cb04b8752e4"}
@@ -1726,7 +1726,7 @@
 {"path":"en/find-jobs-jura/m-w-fensterinstallateur-maschine-pemsa-delemont/","hash":"e067473a28cca1b60dd8cd2f898750118a1d5d29300733473cc6b24cbedd478a"}
 {"path":"en/find-jobs-jura/mitarbeiter-partnerrestaurant-student-post-m-w-d-coop-genossenschaft-haute-sorne/","hash":"0808e3b1ae1b922b126470b494b2fd2214be16e5444ac70feb00df3763166634"}
 {"path":"en/find-jobs-jura/projektmanager-business-manager-designer-m-w-100-baumont-ag-porrentruy-25c18442/","hash":"2195584bfa29759ee6e535572e98a4062ce8c055045970554282ff8f97ebe630"}
-{"path":"en/find-jobs-jura/spezialist-fur-frische-produkte-migros-porrentruy-societe-cooperative-migros-bale-porrentruy/","hash":"ec7f69cdd0b0bd10025d28f8a78d94fd7c7e345d50842ef72bcb26a612d2abc1"}
+{"path":"en/find-jobs-jura/spezialist-fur-frische-produkte-migros-porrentruy-societe-cooperative-migros-bale-porrentruy/","hash":"f21bb5a29d463b6c018ad9f3ef3c0edd7b48bd0274460a19606b02f0dbde7eac"}
 {"path":"en/find-jobs-jura/stagiaire-supply-chain-donze-baume-les-breuleux/","hash":"3c681e54254ddadaaf80fa03518dc9192bc3a02c26be7ea50bfd0e166687393f"}
 {"path":"en/find-jobs-jura/supply-chain-praktikant-donze-baume-les-breuleux/","hash":"959be5e84d009c2628b3e245664bb6ebace0c2db86f1e9e6dfa56d13a74992cf"}
 {"path":"en/find-jobs-jura/technischer-und-sicherheitsmanager-m-w-80-100-clinique-le-noirmont-le-noirmont/","hash":"4ad5c229c5d290e8d0c4e8c97b6ef72d81f421eec6267785d294ee7e45c20684"}
@@ -2009,4 +2009,4 @@
 {"type":"kind","kind":"cf-hot-404-bridge","templateVersion":"cf-hot-404-bridge@1","sourceVersion":"input@1","state":"live"}
 {"path":"en/find-jobs-jura/page-23/","hash":"34ed6070fbcd1ce0ed524a69d3d34b8db9d77e7ca63dddc4366717e75d83b3f5"}
 {"path":"en/find-jobs-jura/vocational-trainer-nursing-m-f-universitats-kinderspital-zurich-kispi-zurich/","hash":"1de6bbffe7b870e3dc054e903b1da2eeadb2453b288dbc7efc7e40b7b8c72599"}
-{"type":"footer","counts":{"total":2003,"byKind":{"active-job":306,"expired-soft-landing":1314,"legacy-slug-bridge":88,"previous-slugs-full-content":3,"cross-locale-reconciliation":16,"related-search-cluster":274,"related-search-sitemap":0,"cf-hot-404-bridge":2}},"jobsSeoEmitterFingerprint":{"active-job":"7f500eaa6aa25026d1b8456c236a8f29a7041038d7e351d474f0de5e475ef1fc","cross-locale-reconciliation":"3cafb17f6828fe5efa82a606b85a422b86c612d5d6f14dc012a1f9c74632ef40","expired-soft-landing":"b12e4128cb3cf5fe23f0d2950d56231ba01a9bdec53319574fca60dec97f48dd","legacy-slug-bridge":"473e2ad3b30f053583f0c49377b7c8d79a7300df9a6c8b63b3a315405b5a4e8b","previous-slugs-full-content":"6dc169e224ccc8eaf4087dfab467fcb28a50f9dfe9ab905a9e40a9aa09a4520e"},"renderFingerprint":{"active-job":"7f500eaa6aa25026d1b8456c236a8f29a7041038d7e351d474f0de5e475ef1fc","expired-soft-landing":"b12e4128cb3cf5fe23f0d2950d56231ba01a9bdec53319574fca60dec97f48dd","legacy-slug-bridge":"473e2ad3b30f053583f0c49377b7c8d79a7300df9a6c8b63b3a315405b5a4e8b","previous-slugs-full-content":"6dc169e224ccc8eaf4087dfab467fcb28a50f9dfe9ab905a9e40a9aa09a4520e","cross-locale-reconciliation":"3cafb17f6828fe5efa82a606b85a422b86c612d5d6f14dc012a1f9c74632ef40"}}
+{"type":"footer","counts":{"total":2003,"byKind":{"active-job":306,"expired-soft-landing":1314,"legacy-slug-bridge":88,"previous-slugs-full-content":3,"cross-locale-reconciliation":16,"related-search-cluster":274,"related-search-sitemap":0,"cf-hot-404-bridge":2}},"jobsSeoEmitterFingerprint":{"active-job":"7b5e1d630e07c2cac953dda979656e57a8198bb433ee5e33dfb06ac1988e1200","cross-locale-reconciliation":"14e536acae0e08b26d15fece7b0b34ad95cced32538d14e8f9dcf491f7cba1ad","expired-soft-landing":"18466127b4cd46985e46289a7631a17a4781430a8a9709512c832720e6f63546","legacy-slug-bridge":"16bc0d29828323060aef355953ca3b39cd6e85f1455d121baf76a27425a48b11","previous-slugs-full-content":"29edab26e1e4afc1cca0a091487fb0535a7535a47e782a778a647e47aba0175c"},"renderFingerprint":{"active-job":"7b5e1d630e07c2cac953dda979656e57a8198bb433ee5e33dfb06ac1988e1200","expired-soft-landing":"18466127b4cd46985e46289a7631a17a4781430a8a9709512c832720e6f63546","legacy-slug-bridge":"16bc0d29828323060aef355953ca3b39cd6e85f1455d121baf76a27425a48b11","previous-slugs-full-content":"29edab26e1e4afc1cca0a091487fb0535a7535a47e782a778a647e47aba0175c","cross-locale-reconciliation":"14e536acae0e08b26d15fece7b0b34ad95cced32538d14e8f9dcf491f7cba1ad"}}
